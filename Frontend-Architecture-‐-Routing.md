@@ -1,3 +1,5 @@
+This is a design document detailing the decision process for selecting the routing system / framework for the frontend part of this project.
+
 ## Major Frameworks
 
 - [Tanstack Router](https://tanstack.com/router/latest)
