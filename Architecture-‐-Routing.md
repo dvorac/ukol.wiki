@@ -1,11 +1,3 @@
-⚠️ This is a research and design task, with optional follow-up tasks to actually implement
-
-## Summary
-
-I should put down documentation about which routing framework is best for my needs here, and compare and contrast the most popular available frameworks.
-
-I also want to record and summarize that research in a document in the Wiki for this project, so I can share or prove that out later.
-
 ## Major Frameworks
 
 - [Tanstack Router](https://tanstack.com/router/latest)
